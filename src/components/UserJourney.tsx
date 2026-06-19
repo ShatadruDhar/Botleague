@@ -30,7 +30,7 @@ const steps = [
 export function UserJourney() {
   return (
     <section id="programs" className="w-full bg-primary py-16 md:py-20">
-      <div className="w-full px-6 md:px-10">
+      <div className="w-full px-6 md:px-10 lg:px-12">
         <div className="mb-12 text-center">
           <span className="mb-2 block text-[11px] font-semibold uppercase tracking-[0.2em] text-accent">
             USER JOURNEY

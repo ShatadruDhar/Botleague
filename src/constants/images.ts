@@ -1,13 +1,24 @@
-/** Local assets from /public/images — mapped to Figma sections */
+/** Local assets from /public/images — organized by section */
 export const images = {
-  hero: '/images/hero.png',
-  logo: '/images/logo.png',
+  brand: {
+    logo: '/images/brand/logo.png',
+  },
+  hero: '/images/hero/hero.png',
   leaderboard: '/images/leaderboard.png',
+  about: {
+    diagram: '/images/about/diagram.png',
+  },
   journey: {
-    tools: '/images/la_tools.png',
-    palace: '/images/game-icons_indian-palace.png',
-    ranking: '/images/solar_ranking-linear.png',
-    community: '/images/Vector.png',
+    tools: '/images/journey/tools.png',
+    palace: '/images/journey/palace.png',
+    ranking: '/images/journey/ranking.png',
+    community: '/images/journey/community.png',
+  },
+  categories: {
+    miniMakers: '/images/categories/mini-makers.png',
+    juniorInnovators: '/images/categories/junior-innovators.png',
+    youngEngineers: '/images/categories/young-engineers.png',
+    roboMinds: '/images/categories/robo-minds.png',
   },
   disciplines: {
     roboRace: '/images/disciplines/robo-race.jpg',

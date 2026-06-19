@@ -23,7 +23,7 @@ export function Header() {
         <nav className="relative mx-auto flex h-[68px] w-full items-center px-6 lg:h-[72px] lg:px-12">
           {/* Logo */}
           <a href="#" className="relative z-10 shrink-0">
-            <img src={images.logo} alt="BotLeague" className="h-9 w-auto lg:h-10" />
+            <img src={images.brand.logo} alt="BotLeague" className="h-9 w-auto lg:h-10" />
           </a>
 
           {/* Desktop nav — centered */}

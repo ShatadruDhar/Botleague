@@ -3,24 +3,25 @@ import { images } from '../constants/images';
 
 export function Hero() {
   return (
-    <section id="hero" className="w-full bg-primary">
-      <div className="relative hidden min-h-[600px] w-full items-stretch overflow-hidden md:flex">
-        <div className="relative z-10 flex w-[44%] shrink-0 items-center px-10 py-20 lg:px-16">
-          <div className="max-w-[500px]">
+    <section id="hero" className="relative w-full bg-black">
+      {/* Desktop — full-bleed image with left fade like Figma */}
+      <div className="relative hidden min-h-[620px] w-full overflow-hidden md:block">
+        <img
+          src={images.hero}
+          alt="Battle bots in combat arena"
+          className="absolute inset-0 h-full w-full object-cover object-[70%_center]"
+        />
+        <div className="absolute inset-0 bg-gradient-to-r from-black from-35% via-black/85 via-50% to-black/10" />
+        <LiveBadge className="absolute right-10 top-10 z-20" />
+
+        <div className="relative z-10 flex min-h-[620px] w-full items-center px-10 lg:px-16">
+          <div className="max-w-[520px]">
             <HeroContent />
           </div>
         </div>
-        <div className="relative flex-1">
-          <img
-            src={images.hero}
-            alt="Battle bots in combat arena"
-            className="h-full w-full object-cover object-center"
-          />
-          <div className="absolute inset-0 bg-gradient-to-r from-primary from-25% via-primary/75 to-primary/20" />
-          <LiveBadge className="absolute right-8 top-8 z-20" />
-        </div>
       </div>
 
+      {/* Mobile */}
       <div className="relative flex w-full flex-col md:hidden">
         <div className="px-6 py-12">
           <HeroContent />
@@ -31,7 +32,7 @@ export function Hero() {
             alt="Battle bots in combat arena"
             className="h-full w-full object-cover object-center"
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-primary via-primary/40 to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent" />
           <LiveBadge className="absolute right-4 top-4 z-20 scale-90" />
         </div>
       </div>
@@ -43,7 +44,7 @@ function LiveBadge({ className = '' }: { className?: string }) {
   return (
     <div
       className={[
-        'flex max-w-[320px] flex-wrap items-center gap-2 rounded-full border border-border bg-black/75 px-4 py-2 backdrop-blur-sm',
+        'flex max-w-[340px] flex-wrap items-center gap-2 rounded-full border border-white/10 bg-black/80 px-4 py-2 backdrop-blur-sm',
         className,
       ].join(' ')}
     >
@@ -65,12 +66,12 @@ function LiveBadge({ className = '' }: { className?: string }) {
 function HeroContent() {
   return (
     <>
-      <h1 className="font-display mb-5 text-[clamp(34px,4.8vw,62px)] font-extrabold uppercase leading-[1.02] tracking-wide text-white">
+      <h1 className="font-display mb-5 text-[clamp(34px,4.8vw,64px)] font-extrabold uppercase leading-[1.02] tracking-wide text-white">
         INDIA&apos;S ULTIMATE
         <br />
         ROBOTICS ARENA
       </h1>
-      <p className="mb-8 font-sans text-sm font-normal leading-relaxed text-secondary md:text-[15px]">
+      <p className="mb-8 font-sans text-sm font-normal leading-relaxed text-white/75 md:text-[15px]">
         Build.Compete.Rank.The National
         <br />
         Ecosystem for Robotics Arena
